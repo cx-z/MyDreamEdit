@@ -1,0 +1,73 @@
+# ------------------------------------------------------------------------------
+# macOS
+# ------------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# ------------------------------------------------------------------------------
+# Xcode
+# ------------------------------------------------------------------------------
+# Build generated
+build/
+DerivedData/
+
+# Per-user, not-shared Xcode settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+
+# Other generated files
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+.spm-cache/
+
+# CocoaPods (not in use but in case it gets added later)
+Pods/
+*.xcworkspace/xcuserdata/
+
+# Carthage (same)
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# ------------------------------------------------------------------------------
+# Editors / Tooling
+# ------------------------------------------------------------------------------
+.idea/
+*.swp
+*.swo
+.vscode/
+
+# ------------------------------------------------------------------------------
+# Secrets — never commit
+# ------------------------------------------------------------------------------
+GoogleService-Info.plist
+*.p12
+*.mobileprovision
+*.cer
+.env
+.env.*
+!.env.example
